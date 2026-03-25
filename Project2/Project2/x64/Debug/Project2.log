@@ -1,0 +1,20 @@
+﻿  Project2.cpp
+C:\learn C++\Cours 10 OOP\Project2\clsString.h(39,25): warning C4267: 'return': conversion from 'size_t' to 'short', possible loss of data
+  (compiling source file 'Project2.cpp')
+  
+C:\learn C++\Cours 10 OOP\Project2\clsString.h(44,29): warning C4267: 'return': conversion from 'size_t' to 'short', possible loss of data
+  (compiling source file 'Project2.cpp')
+  
+C:\learn C++\Cours 10 OOP\Project2\clsString.h(56,30): warning C4267: '=': conversion from 'size_t' to 'short', possible loss of data
+  (compiling source file 'Project2.cpp')
+  
+C:\learn C++\Cours 10 OOP\Project2\clsString.h(193,29): warning C4267: 'return': conversion from 'size_t' to 'short', possible loss of data
+  (compiling source file 'Project2.cpp')
+  
+C:\learn C++\Cours 10 OOP\Project2\clsString.h(324,30): warning C4267: '=': conversion from 'size_t' to 'short', possible loss of data
+  (compiling source file 'Project2.cpp')
+  
+C:\learn C++\Cours 10 OOP\Project2\clsString.h(372,22): warning C4267: 'initializing': conversion from 'size_t' to 'short', possible loss of data
+  (compiling source file 'Project2.cpp')
+  
+  Project2.vcxproj -> C:\learn C++\Cours 10 OOP\Project2\x64\Debug\Project2.exe

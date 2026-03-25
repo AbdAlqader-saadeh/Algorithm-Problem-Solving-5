@@ -1,0 +1,9 @@
+﻿  TemplatsPractic.cpp
+C:\learn C++\Cours 10 OOP\TemplatsPractic\TemplatsPractic.cpp(111,22): error C2371: 'intCalc': redefinition; different basic types
+      C:\learn C++\Cours 10 OOP\TemplatsPractic\TemplatsPractic.cpp(106,19):
+      see declaration of 'intCalc'
+  
+C:\learn C++\Cours 10 OOP\TemplatsPractic\TemplatsPractic.cpp(124,22): error C2086: 'Calculator<double> doubleCalc': redefinition
+      C:\learn C++\Cours 10 OOP\TemplatsPractic\TemplatsPractic.cpp(119,22):
+      see declaration of 'doubleCalc'
+  

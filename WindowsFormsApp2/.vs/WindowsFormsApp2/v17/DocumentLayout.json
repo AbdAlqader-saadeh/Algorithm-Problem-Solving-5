@@ -1,0 +1,107 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\learn C\u002B\u002B\\Cours 10 OOP\\WindowsFormsApp2\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{CDA1AD06-44B2-4822-8A06-E8F7CF209E9B}|WindowsFormsApp2.csproj|c:\\learn c\u002B\u002B\\cours 10 oop\\windowsformsapp2\\form5.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{CDA1AD06-44B2-4822-8A06-E8F7CF209E9B}|WindowsFormsApp2.csproj|solutionrelative:form5.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{CDA1AD06-44B2-4822-8A06-E8F7CF209E9B}|WindowsFormsApp2.csproj|c:\\learn c\u002B\u002B\\cours 10 oop\\windowsformsapp2\\form5.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{CDA1AD06-44B2-4822-8A06-E8F7CF209E9B}|WindowsFormsApp2.csproj|solutionrelative:form5.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{CDA1AD06-44B2-4822-8A06-E8F7CF209E9B}|WindowsFormsApp2.csproj|c:\\learn c\u002B\u002B\\cours 10 oop\\windowsformsapp2\\frmmdicontainer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{CDA1AD06-44B2-4822-8A06-E8F7CF209E9B}|WindowsFormsApp2.csproj|solutionrelative:frmmdicontainer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{CDA1AD06-44B2-4822-8A06-E8F7CF209E9B}|WindowsFormsApp2.csproj|c:\\learn c\u002B\u002B\\cours 10 oop\\windowsformsapp2\\frmmdicontainer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{CDA1AD06-44B2-4822-8A06-E8F7CF209E9B}|WindowsFormsApp2.csproj|solutionrelative:frmmdicontainer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{CDA1AD06-44B2-4822-8A06-E8F7CF209E9B}|WindowsFormsApp2.csproj|C:\\learn C\u002B\u002B\\Cours 10 OOP\\WindowsFormsApp2\\frmmain.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{CDA1AD06-44B2-4822-8A06-E8F7CF209E9B}|WindowsFormsApp2.csproj|solutionrelative:frmmain.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 1,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedHeight": 186,
+          "SelectedChildIndex": 5,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "frmMain.cs [Design]",
+              "DocumentMoniker": "C:\\learn C\u002B\u002B\\Cours 10 OOP\\WindowsFormsApp2\\frmMain.cs",
+              "RelativeDocumentMoniker": "frmMain.cs",
+              "ToolTip": "C:\\learn C\u002B\u002B\\Cours 10 OOP\\WindowsFormsApp2\\frmMain.cs [Design]",
+              "RelativeToolTip": "frmMain.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-21T13:04:54.287Z",
+              "IsPinned": true,
+              "EditorCaption": " [Design]"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{3ae79031-e1bc-11d0-8f78-00a0c9110057}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "frmMDIContainer.cs",
+              "DocumentMoniker": "C:\\learn C\u002B\u002B\\Cours 10 OOP\\WindowsFormsApp2\\frmMDIContainer.cs",
+              "RelativeDocumentMoniker": "frmMDIContainer.cs",
+              "ToolTip": "C:\\learn C\u002B\u002B\\Cours 10 OOP\\WindowsFormsApp2\\frmMDIContainer.cs",
+              "RelativeToolTip": "frmMDIContainer.cs",
+              "ViewState": "AgIAAAoAAAAAAAAAAAAjwBYAAAAjAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-22T22:37:56.384Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "Form5.cs",
+              "DocumentMoniker": "C:\\learn C\u002B\u002B\\Cours 10 OOP\\WindowsFormsApp2\\Form5.cs",
+              "RelativeDocumentMoniker": "Form5.cs",
+              "ToolTip": "C:\\learn C\u002B\u002B\\Cours 10 OOP\\WindowsFormsApp2\\Form5.cs",
+              "RelativeToolTip": "Form5.cs",
+              "ViewState": "AgIAAAwAAAAAAAAAAAAWwCUAAAAdAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-22T22:35:00.063Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "frmMDIContainer.cs [Design]",
+              "DocumentMoniker": "C:\\learn C\u002B\u002B\\Cours 10 OOP\\WindowsFormsApp2\\frmMDIContainer.cs",
+              "RelativeDocumentMoniker": "frmMDIContainer.cs",
+              "ToolTip": "C:\\learn C\u002B\u002B\\Cours 10 OOP\\WindowsFormsApp2\\frmMDIContainer.cs [Design]",
+              "RelativeToolTip": "frmMDIContainer.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-22T22:08:09.156Z",
+              "EditorCaption": " [Design]"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Form5.cs [Design]",
+              "DocumentMoniker": "C:\\learn C\u002B\u002B\\Cours 10 OOP\\WindowsFormsApp2\\Form5.cs",
+              "RelativeDocumentMoniker": "Form5.cs",
+              "ToolTip": "C:\\learn C\u002B\u002B\\Cours 10 OOP\\WindowsFormsApp2\\Form5.cs [Design]",
+              "RelativeToolTip": "Form5.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-22T21:57:40.652Z",
+              "EditorCaption": " [Design]"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
